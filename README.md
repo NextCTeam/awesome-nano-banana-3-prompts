@@ -4,7 +4,10 @@ A curated, production-tested library of **Nano Banana 3 (Gemini 3.8 Image)** pro
 
 Try these prompts directly in the browser on [NanoBanana3.com](https://nanobanana3.com/) (free daily guest generations + native transparent PNG export) or browse the interactive [Nano Banana 3 Prompt Library](https://nanobanana3.com/prompts).
 
-**Language Guides:**
+**Repository Languages & Dataset:**
+[English (README.md)](./README.md) | [日本語 (README.ja.md)](./README.ja.md) | [한국어 (README.ko.md)](./README.ko.md) | [繁體中文 (README.zh-TW.md)](./README.zh-TW.md) | [Structured JSON (prompts.json)](./prompts.json)
+
+**Live Guides on NanoBanana3.com:**
 [English](https://nanobanana3.com/) | [日本語ガイド](https://nanobanana3.com/ja) | [한국어 가이드](https://nanobanana3.com/ko) | [繁體中文指南](https://nanobanana3.com/zh-tw)
 
 ---

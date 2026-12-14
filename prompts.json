@@ -1,0 +1,79 @@
+{
+  "name": "awesome-nano-banana-3-prompts",
+  "version": "1.0.0",
+  "homepage": "https://nanobanana3.com",
+  "llms_txt": "https://nanobanana3.com/llms.txt",
+  "languages": ["en", "ja", "ko", "zh-TW"],
+  "prompts": [
+    {
+      "id": "layer-packaging-swap",
+      "category": "layer-editing",
+      "title": "Product Packaging Colorway Swap",
+      "guide_url": "https://nanobanana3.com/layer-editing",
+      "prompt": "Keep the exact camera angle, studio softbox reflections, glass highlights, and background shadow of the original bottle. Replace only the label paper color with matte sage green (#7A9A84) and change the foil typography to \"BOTANICA NO. 03\" in crisp uppercase serif. Do not alter the bottle silhouette or liquid refraction."
+    },
+    {
+      "id": "layer-interior-relight",
+      "category": "layer-editing",
+      "title": "Architectural Interior Relighting",
+      "guide_url": "https://nanobanana3.com/layer-editing",
+      "prompt": "Preserve all furniture geometry, wall textures, and floor grain verbatim. Change the exterior window light from bright midday sun to deep Nordic twilight blue hour, and turn on the warm 2700K recessed ceiling spotlights and table lamp with realistic soft falloff across the oak dining table."
+    },
+    {
+      "id": "live2d-standing-apose",
+      "category": "live2d",
+      "title": "Front-Facing Live2D Standing Model (A-Pose)",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-live2d",
+      "prompt": "Anime VTuber character illustration, strictly symmetrical front-facing standing pose, arms slightly angled away from torso for Live2D rigging, clean cel-shaded lineart, neutral studio lighting with zero cast shadows across the neck or collar, isolated on a solid pure white background, crisp edges around hair strands, ribbon, and sleeves."
+    },
+    {
+      "id": "live2d-expression-grid",
+      "category": "live2d",
+      "title": "2x3 Separated Expression Sheet",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-live2d",
+      "prompt": "2x3 character expression reference grid for the exact same anime character: (1) neutral calm smile, (2) bright open-mouth laugh, (3) surprised wide eyes, (4) shy blush with averted gaze, (5) confident smirk, (6) sleepy half-lidded eyes. Maintain identical head proportion, hair parting, and line weight across all six frames on a clean white background."
+    },
+    {
+      "id": "transparent-saas-icon",
+      "category": "transparent-background",
+      "title": "SaaS 3D Isometric Icon (Alpha-Ready)",
+      "guide_url": "https://nanobanana3.com/transparent-background",
+      "prompt": "Minimalist frosted-glass 3D isometric icon of a cloud database shield, soft cobalt and pearl highlights, zero drop shadow on canvas, centered with generous padding on a pure uniform background for clean transparent PNG alpha extraction, 4K studio render."
+    },
+    {
+      "id": "transparent-product-cutout",
+      "category": "transparent-background",
+      "title": "Hero Product Cutout for Landing Pages",
+      "guide_url": "https://nanobanana3.com/transparent-background",
+      "prompt": "Commercial packshot of a matte-black wireless studio headphone angled at 3/4 view, subtle brushed aluminum accents, crisp edge separation, no floor shadow, no backdrop props, isolated cleanly for immediate transparent PNG export."
+    },
+    {
+      "id": "coord-editorial-hero",
+      "category": "coordinates",
+      "title": "3-Zone Editorial Hero Banner (Text-Safe Left Margin)",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-coordinates-prompts",
+      "prompt": "16:9 widescreen hero photograph. Keep the left 40% of the frame (x: 0.0 to 0.40) as clean, dark obsidian negative space with subtle soft gradient for headline overlay. Position a minimalist titanium espresso machine in the right third (x: 0.60 to 0.92, y: 0.15 to 0.90) lit by a dramatic rim light from top-right."
+    },
+    {
+      "id": "seg-foreground-extract",
+      "category": "segmentation",
+      "title": "Semantic Foreground Extraction",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-segmentation",
+      "prompt": "Segment and isolate only the red vintage Vespa scooter parked in the center foreground (x: 0.28 to 0.72, y: 0.35 to 0.88). Preserve mirror reflections and chrome details accurately while replacing the entire cobblestone street and pedestrians outside the scooter silhouette with a clean neutral studio backdrop."
+    },
+    {
+      "id": "svg-swiss-poster",
+      "category": "svg-text",
+      "title": "Swiss Poster Typography",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-svg-text",
+      "prompt": "Minimalist Swiss international typographic poster on warm archival paper (#F4F1EA). Top-left bold Helvetica Neue headline reading \"DESIGN SYSTEMS 2026\". Center geometric bauhaus composition in vermilion red and deep navy. Bottom caption aligned left: \"ZURICH / TOKYO / NEW YORK — OCTOBER 12\". Sharp vector edges, print-ready clarity."
+    },
+    {
+      "id": "svg-vector-mascot",
+      "category": "svg-text",
+      "title": "Clean Vector Mascot Ready for SVG Tracing",
+      "guide_url": "https://nanobanana3.com/nano-banana-3-svg-text",
+      "prompt": "Flat geometric vector mascot of a geometric origami fox holding a glowing golden prism, limited 4-color palette (#0F172A, #F97316, #FACC15, #FFFFFF), crisp uniform stroke weight, no gradients, no halftone noise, centered on pure white background for instant SVG vectorization."
+    }
+  ]
+}
